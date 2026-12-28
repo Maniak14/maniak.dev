@@ -1,0 +1,131 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@custom-variant dark (&:where([data-theme="dark"] *));
+
+:root {
+  color-scheme: light;
+  --background: #DDE8E3;
+  --foreground: #16211D;
+  --primary: #0B6B4F;
+  --link: #0B6B4F;
+  --sheet: #FAFCFB;
+  --card: #fff;
+  --glyph: #0B6B4F;
+  --glyph-moving: #C2571A;
+  --bezier-jiggle: cubic-bezier(0.55, -0.03, 0.15, 1.41);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #0C0F0E;
+  --foreground: #E4EAE7;
+  --link: #4EC9A0;
+  --sheet: #141816;
+  --card: #1B211E;
+  --glyph: #4EC9A0;
+  --glyph-moving: #E5C07B;
+  --color-neutral-300: #2E3733;
+  --color-neutral-400: #4D5B55;
+}
+
+/* Logos noirs, invisibles sur fond sombre */
+[data-theme="dark"] img[src*="/comp-"]:not([src$="/comp-react.svg"], [src$="/comp-ts.svg"]) {
+  filter: brightness(0) invert(1);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-sheet: var(--sheet);
+  --color-card: var(--card);
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+@layer utilities {
+  .vl-highlight {
+    background: var(--primary);
+    color: #fff;
+    letter-spacing: -.06em;
+    border-radius: 7px;
+    margin: 0 0.3rem;
+    line-height: 100%;
+    padding: 0.3rem 0.6rem;
+    font-family: var(--font-jetbrains), monospace;
+    font-weight: 700 !important;
+    leading-trim: both;
+    text-edge: cap;
+    display: inline-block !important;
+  }
+
+  .vl-light {
+    background: color-mix(in srgb, var(--link) 18%, transparent);
+    color: var(--link);
+  }
+
+  .link {
+    color: var(--link) !important;
+    font-weight: 600 !important;
+    text-decoration: none;
+    text-underline-offset: 3px;
+  }
+
+  .link-hidden:hover {
+    color: var(--link) !important;
+    text-underline-offset: 3px;
+    text-decoration: underline;
+  }
+
+  .link-hidden-stale:hover {
+    text-underline-offset: 3px;
+    text-decoration: underline;
+  }
+
+  .link:hover {
+    text-decoration: underline;
+  }
+}
+
+.gradient-bg {
+  background: linear-gradient(180deg, #9CCDBB 0%, #CADFD7 51.92%, var(--background) 100%);
+  position: fixed;
+  z-index: -999;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 50%;
+}
+
+[data-theme="dark"] .gradient-bg {
+  background: linear-gradient(180deg, #123A2D 0%, #0F211B 51.92%, var(--background) 100%);
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 3px;
+}

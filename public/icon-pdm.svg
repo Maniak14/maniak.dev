@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#0e0e0e"/>
+  <text x="50%" y="52%" dominant-baseline="middle" text-anchor="middle"
+        font-family="'Arial Black', Arial, sans-serif"
+        font-size="28" font-weight="900" font-style="italic"
+        letter-spacing="-1">
+    <tspan fill="#ffffff">P</tspan><tspan fill="#e61c1c">D</tspan><tspan fill="#ffffff">M</tspan>
+  </text>
+</svg>

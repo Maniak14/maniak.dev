@@ -1,0 +1,33 @@
+---
+order: 1
+project: "Aurae"
+title: "Les listes, la porte et les tables d’une boîte de nuit"
+description: "Un logiciel privé pour l’équipe, du promoteur à la direction"
+date: "2026-12-01"
+tags: ["Projet privé", "Boîte de nuit"]
+tools: ["react", "ts", "supabase"]
+image: "/projects/aurae-accueil.jpg"
+icon: "/icon-aurae.svg"
+accentColor: "#0B62E0"
+backgroundColor: "#eef3fb"
+paperColor: "#ffffff"
+---
+
+Aurae réunit ce qu’une boîte de nuit gère souvent entre un tableur, des messages et une feuille à l’entrée : les listes d’invités, le contrôle à la porte, les tables et le travail des promoteurs.
+
+## À la porte
+
+Chaque invité reçoit un QR code personnel. Le videur le scanne avec son téléphone et sait tout de suite si la personne est sur la liste, si le code a déjà servi ou si l’entrée lui est refusée. Si le réseau lâche, la liste reste sur le téléphone.
+
+<LightGalleryWrapper>
+  <MdxLightboxImage src="/projects/aurae-porte.jpg" alt="Le scan d’un invité à l’entrée" className="rounded-xl border border-neutral-300 shadow-lg" />
+  <MdxLightboxImage src="/projects/aurae-salle.jpg" alt="Le plan de salle et la réservation des tables" className="rounded-xl border border-neutral-300 shadow-lg" />
+</LightGalleryWrapper>
+
+## Dans la salle
+
+La direction dessine le plan, fixe le prix des tables pour la soirée et ouvre la réservation en ligne. Les paiements passent par Stripe.
+
+## Et derrière
+
+Le site est en React et TypeScript. Les comptes et les données sont sur Supabase, et Aurae s’installe sur un téléphone sans passer par un store.

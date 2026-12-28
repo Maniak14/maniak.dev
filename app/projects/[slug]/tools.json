@@ -1,0 +1,27 @@
+{
+  "react": {
+    "label": "React",
+    "icon": "/comp-react.svg",
+    "url": "https://react.dev/"
+  },
+  "ts": {
+    "label": "TypeScript",
+    "icon": "/comp-ts.svg",
+    "url": "https://www.typescriptlang.org/"
+  },
+  "next": {
+    "label": "Next.js",
+    "icon": "/comp-next.svg",
+    "url": "https://nextjs.org/"
+  },
+  "supabase": {
+    "label": "Supabase",
+    "icon": "/comp-supabase.svg",
+    "url": "https://supabase.com/"
+  },
+  "docker": {
+    "label": "Docker",
+    "icon": "/comp-docker.svg",
+    "url": "https://www.docker.com/"
+  }
+}
