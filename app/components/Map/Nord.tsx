@@ -20,8 +20,8 @@ const Nord = () => (
       </g>
     </svg>
 
-    {/* Le centre du point (14, 14) tombe sur Cambrai : 62 % et 32 % de la carte. */}
-    <div className="absolute left-[62%] top-[32%] -translate-3.5">
+    {/* Le centre du point (14, 14) tombe sur Lille : 58,2 % et 17,5 % de la carte. */}
+    <div className="absolute left-[58.2%] top-[17.5%] -translate-3.5">
       <svg width={55} height={93} fill="none" aria-hidden className="overflow-visible">
         <motion.circle
           cx={14} cy={14} r={10} stroke="var(--link)" strokeOpacity={0.3} strokeWidth={8}
@@ -48,7 +48,7 @@ const Nord = () => (
         transition={{ duration: 0.7, delay: 0.5, type: "spring" }}
       >
         <p className="font-semibold">je viens d’ici 🏠</p>
-        <p className="text-sm opacity-70 -mt-0.5">(vers Cambrai)</p>
+        <p className="text-sm opacity-70 -mt-0.5">(vers Lille)</p>
       </motion.div>
       </div>
     </div>
