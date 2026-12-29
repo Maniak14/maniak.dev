@@ -1,10 +1,11 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import SmoothScroll from "./components/SmoothScroll";
 
 import { IBM_Plex_Sans, JetBrains_Mono } from 'next/font/google'
 import Navigation from "./components/Navigation/Navigation";
 import Motion from "./components/Motion";
+import { share } from "@/lib/share";
 
 const font = IBM_Plex_Sans({ subsets: ['latin'] });
 const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-jetbrains' });
@@ -15,8 +16,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://maniak.dev"),
   title: { default: "maniak", template: "%s · maniak" },
   description,
-  openGraph: { title: "maniak", description, url: "/", siteName: "maniak", locale: "fr_FR", type: "website" },
+  ...share({ title: "maniak", description, url: "/" }),
 };
+
+// Couleur de la barre à gauche de l’aperçu sur Discord.
+export const viewport: Viewport = { themeColor: "#0B6B4F" };
 
 // Avant le premier affichage, pour éviter un flash blanc : choix enregistré, sinon mode clair.
 const themeScript = `(() => {

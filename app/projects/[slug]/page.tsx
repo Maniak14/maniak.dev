@@ -8,6 +8,7 @@ import ProjectHeader from "@/app/components/Project/ProjectHeader";
 import LightGalleryWrapper from "@/app/components/Gallery/LightGalleryWrapper";
 import MdxLightboxImage from "@/app/components/Gallery/MdxLightboxImage";
 import toolsList from "./tools.json";
+import { share } from "@/lib/share";
 
 interface Props {
   params: Promise<{
@@ -25,10 +26,16 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   try {
-    const project = getProjectBySlug(slug);
+    const { project, title, description, image } = getProjectBySlug(slug).frontmatter;
     return {
-      title: project.frontmatter.project,
-      description: project.frontmatter.description,
+      title: project,
+      description,
+      ...share({
+        title: project,
+        description: `${title}. ${description}.`,
+        url: `/projects/${slug}/`,
+        image: { url: image, alt: `Capture d’écran de ${project}` },
+      }),
     };
   } catch {
     return {

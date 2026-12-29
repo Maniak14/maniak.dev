@@ -4,9 +4,14 @@ import type { Metadata } from 'next'
 import Image from "next/image";
 import Link from "next/link";
 import GridIcon from "../components/Icons/Grid";
+import { share } from "@/lib/share";
+
+const description = "Des sites pour FlashFA, un serveur GTA RP, et des outils pour la sécurité, le stream ou les boîtes de nuit.";
 
 export const metadata: Metadata = {
   title: 'Projets',
+  description,
+  ...share({ title: "Les projets de maniak", description, url: "/projects/" }),
 }
 
 export default function Home() {
