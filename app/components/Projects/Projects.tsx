@@ -5,7 +5,7 @@ import ProjectCard from "./ProjectCard";
 
 const projects = [
   {
-    icon: "/icon-insecwatch-oeil.svg", banner: "/projects/insecwatch-accueil.jpg", name: "InSecWatch", type: "Sécurité",
+    icon: "/icon-insecwatch-i.svg", banner: "/projects/insecwatch-accueil.jpg", name: "InSecWatch", type: "Sécurité",
     title: "Savoir vite quelles failles nous concernent", info: "React et TypeScript", href: "/projects/insecwatch/",
   },
   {
