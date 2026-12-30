@@ -23,5 +23,10 @@
     "label": "Docker",
     "icon": "/comp-docker.svg",
     "url": "https://www.docker.com/"
+  },
+  "python": {
+    "label": "Python",
+    "icon": "/comp-python.svg",
+    "url": "https://www.python.org/"
   }
 }

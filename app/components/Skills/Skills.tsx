@@ -27,7 +27,7 @@ const skills = [
   },
   {
     slug: "python", icon: "/comp-python.svg", title: "Python", type: "Bots et scripts",
-    detail: <>Pratique pour faire un bot Discord ou automatiser ce que je n’ai pas envie de refaire à la main.</>,
+    detail: <>Pratique pour faire un bot Discord, comme celui de <A to="qamar-ecom">Qamar Ecom</A>, ou automatiser ce que je n’ai pas envie de refaire à la main.</>,
   },
 ];
 

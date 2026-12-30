@@ -9,6 +9,10 @@ const projects = [
     title: "Savoir vite quelles failles nous concernent", info: "React et TypeScript", href: "/projects/insecwatch/",
   },
   {
+    icon: "/icon-qamar.png", banner: "/projects/qamar-accueil.jpg", name: "Qamar Ecom", type: "E-commerce",
+    title: "Le bot Discord d’une formation, en ligne depuis un an", info: "Python et Docker", href: "/projects/qamar-ecom/",
+  },
+  {
     icon: "/icon-aurae.svg", banner: "/projects/aurae-accueil.jpg", name: "Aurae", type: "Projet privé",
     title: "Les listes, la porte et les tables d’une boîte de nuit", info: "React, TypeScript et Supabase", href: "/projects/aurae/",
   },
@@ -39,7 +43,7 @@ const projects = [
 ];
 
 const Projects = () => (
-  <div className="grid grid-cols-1 lg:grid-cols-4 gap-2 my-16 w-full lg:w-[136%] max-w-[calc(100vw-20px)]">
+  <div className="grid grid-cols-1 lg:grid-cols-3 gap-2 my-16 w-full lg:w-[136%] max-w-[calc(100vw-20px)]">
     {projects.map((project, index) => (
       <motion.div
         key={project.href}

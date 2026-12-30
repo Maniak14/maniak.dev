@@ -6,7 +6,7 @@ import Link from "next/link";
 import GridIcon from "../components/Icons/Grid";
 import { share } from "@/lib/share";
 
-const description = "Des sites pour FlashFA, un serveur GTA RP, et des outils pour la sécurité, le stream ou les boîtes de nuit.";
+const description = "Des sites pour FlashFA, un serveur GTA RP, des outils pour la sécurité, le stream ou les boîtes de nuit, et un bot Discord.";
 
 export const metadata: Metadata = {
   title: 'Projets',
@@ -26,7 +26,7 @@ export default function Home() {
             <h1 className="text-3xl md:text-4xl tracking-tight font-semibold">Projets</h1>
           </div>
 
-          <p>Des sites pour FlashFA, un serveur GTA RP, et des outils pour la sécurité, le stream ou les boîtes de nuit. Certains sont faits avec KF5.</p>
+          <p>Des sites pour FlashFA, un serveur GTA RP, des outils pour la sécurité, le stream ou les boîtes de nuit, et un bot Discord. Certains sont faits avec KF5.</p>
         </div>
         
         <div className="flex flex-col gap-6 w-full">

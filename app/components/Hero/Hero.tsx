@@ -14,6 +14,7 @@ import { links } from "@/lib/site";
 
 const recent = [
   { name: "InSecWatch", word: "InSecWatch", icon: "/icon-insecwatch.svg", href: "/projects/insecwatch/" },
+  { name: "Qamar Ecom", word: "Qamar", icon: "/icon-qamar.png", href: "/projects/qamar-ecom/" },
   { name: "PDM", word: "PDM", icon: "/icon-pdm.svg", href: "/projects/pdm/" },
   { name: "Aurae", word: "Aurae", icon: "/icon-aurae.svg", href: "/projects/aurae/" },
   { name: "Tally", word: "Tally", icon: "/icon-tally.svg", href: "/projects/tally/" },
